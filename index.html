@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#6A1BB1">
+<title>ZIV Wallet — Zaydan International Ventures</title>
+
+<style>
+:root {
+  --bg: #ffffff;
+  --surface: #faf7ff;
+  --surface-alt: #f1e8ff;
+  --text: #542080;
+  --muted: #655477;
+  --accent: #6a1bb1;
+  --accent-light: #a855e8;
+  --border: #e2d1f5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+header {
+  background: white;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 17px 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand {
+  font-size: 25px;
+  font-weight: 900;
+  color: #6a1bb1;
+}
+
+.brand span {
+  color: #a855e8;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 17px;
+}
+
+.nav-links a {
+  color: #6a1bb1;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 75px 0;
+  text-align: center;
+  background: linear-gradient(180deg,#f1e8ff,#ffffff);
+}
+
+.badge {
+  display: inline-block;
+  background: #ead5ff;
+  color: #6a1bb1;
+  padding: 8px 17px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  color: #6a1bb1;
+  font-size: clamp(30px,5vw,48px);
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  max-width: 720px;
+  margin: auto auto 25px;
+  color: #655477;
+  font-size: 16px;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg,#6a1bb1,#a855e8);
+  color: white;
+  padding: 13px 27px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+section {
+  padding: 50px 0;
+  border-top: 1px solid var(--border);
+}
+
+h2 {
+  color: #6a1bb1;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  color: #655477;
+  margin-bottom: 28px;
+}
+
+.grid,
+.steps,
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 17px;
+}
+
+.card {
+  background: #faf7ff;
+  border: 1px solid #e2d1f5;
+  border-radius: 15px;
+  padding: 22px;
+  transition: .2s;
+}
+
+.card:hover {
+  border-color: #a855e8;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(106,27,177,.10);
+}
+
+.card h3 {
+  color: #6a1bb1;
+  margin-bottom: 9px;
+  font-size: 18px;
+}
+
+.card p {
+  color: #655477;
+  font-size: 14px;
+}
+
+.step-num {
+  color: #a855e8;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.legal-box {
+  background: #faf7ff;
+  border: 1px solid #e2d1f5;
+  border-radius: 15px;
+  padding: 23px;
+  margin-bottom: 17px;
+}
+
+.legal-box h3 {
+  color: #6a1bb1;
+  margin-bottom: 10px;
+}
+
+.legal-box p {
+  color: #655477;
+  font-size: 14px;
+}
+
+footer {
+  background: #f1e8ff;
+  border-top: 1px solid #e2d1f5;
+  text-align: center;
+  padding: 27px 15px;
+  color: #6a1bb1;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  .nav {
+    justify-content: center;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    padding: 50px 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">ZIV <span>Wallet</span></div>
+
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#security">Security</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#legal">Policies</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+<section class="hero" style="border-top:none;">
+  <div class="badge">
+    Zaydan International Ventures • CAC Registered International Enterprise
+  </div>
+
+  <h1>Simple, Fast &amp; Secure Digital Wallet Payments</h1>
+
+  <p>
+    ZIV Wallet, operated by Zaydan International Ventures, is a digital
+    financial platform providing NGN virtual accounts, domestic bank transfers,
+    and utility payment services across Nigeria with enterprise-grade security.
+  </p>
+
+  <a href="#contact" class="btn">Contact Support</a>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+
+  <p class="section-subtitle">
+    Core Nigerian payment infrastructure delivered through the ZIV Wallet application and integrated APIs.
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Virtual Accounts</h3>
+      <p>Dedicated NGN virtual account numbers allowing customers to fund their wallets via Nigerian bank transfer with automated confirmation.</p>
+    </div>
+
+    <div class="card">
+      <h3>Nigerian Bank Transfers</h3>
+      <p>Fast local transfers to Nigerian commercial and microfinance banks with real-time status tracking and audit records.</p>
+    </div>
+
+    <div class="card">
+      <h3>Bills &amp; Utilities</h3>
+      <p>Convenient payments for electricity, water, cable TV, and educational exam pins directly from a wallet balance.</p>
+    </div>
+
+    <div class="card">
+      <h3>Airtime &amp; Data</h3>
+      <p>Instant mobile airtime and data bundle top-ups across major Nigerian telecom networks.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="security">
+  <h2>Security &amp; Safeguards</h2>
+
+  <p class="section-subtitle">
+    Technical and operational security controls protecting accounts, APIs, and transactions.
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Transport &amp; Credential Protection</h3>
+      <p>All web and API traffic runs over HTTPS/TLS encryption, with secret keys, tokens, and payout credentials isolated on backend infrastructure.</p>
+    </div>
+
+    <div class="card">
+      <h3>Webhook &amp; Ledger Integrity</h3>
+      <p>Payment notifications undergo signature and reference verification before crediting balances, backed by immutable transaction logs and reconciliation.</p>
+    </div>
+
+    <div class="card">
+      <h3>Identity &amp; Risk Controls</h3>
+      <p>Tiered onboarding checks, velocity limits, device/session monitoring, and rapid freeze protocols help prevent unauthorized access and fraud.</p>
+    </div>
+
+    <div class="card">
+      <h3>Regulatory Compliance</h3>
+      <p>Domestic payment operations follow applicable Nigerian banking, data protection, and anti-fraud compliance standards.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="how-it-works">
+  <h2>Transaction Flow</h2>
+
+  <p class="section-subtitle">
+    How customer payments, verifications, and settlements are processed within Nigeria.
+  </p>
+
+  <div class="steps">
+
+    <div class="card">
+      <div class="step-num">STEP 01</div>
+      <h3>Account Creation &amp; Verification</h3>
+      <p>Users register on ZIV Wallet and complete required identity verification checks before accessing full payment features.</p>
+    </div>
+
+    <div class="card">
+      <div class="step-num">STEP 02</div>
+      <h3>Payment Initiation</h3>
+      <p>Customers receive a dedicated NGN virtual account or payment reference to fund their wallet or initiate local transfers.</p>
+    </div>
+
+    <div class="card">
+      <div class="step-num">STEP 03</div>
+      <h3>Webhook Confirmation</h3>
+      <p>Verified payment notifications update balances automatically with transaction logs, receipts, and audit trails.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="legal">
+  <h2>Policies &amp; Compliance</h2>
+
+  <p class="section-subtitle">
+    Key operational policies governing ZIV Wallet and Zaydan International Ventures.
+  </p>
+
+  <div class="legal-box">
+    <h3>Privacy Policy</h3>
+    <p>
+      Zaydan International Ventures collects necessary customer information
+      such as name, phone number, email address, and verification details to
+      operate ZIV Wallet. Customer data is never sold to third parties and is
+      processed strictly for service delivery, security, fraud prevention,
+      regulatory compliance, and customer support.
+    </p>
+  </div>
+
+  <div class="legal-box">
+    <h3>Terms of Use</h3>
+    <p>
+      By using ZIV Wallet, users agree to provide accurate registration
+      details and conduct lawful transactions. Accounts suspected of fraud
+      or policy violations may be suspended or restricted. Transaction
+      reversals and dispute inquiries are handled promptly through our
+      support channel.
+    </p>
+  </div>
+
+</section>
+
+<section id="contact">
+  <h2>Contact &amp; Support</h2>
+
+  <p class="section-subtitle">
+    Reach out to our team for inquiries, dispute resolution, security reports, or compliance requests.
+  </p>
+
+  <div class="contact-grid">
+
+    <div class="card">
+      <h3>Registered Enterprise</h3>
+      <p>Zaydan International Ventures</p>
+    </div>
+
+    <div class="card">
+      <h3>Official Phone</h3>
+      <p>
+        <a href="tel:+2349120532428">
+          +234 912 053 2428
+        </a>
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Support Email</h3>
+      <p>
+        <a href="mailto:zivone50@gmail.com">
+          zivone50@gmail.com
+        </a>
+      </p>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2026 ZIV Wallet — Operated by Zaydan International Ventures.
+  All rights reserved.
+</footer>
+
+</body>
+</html>
